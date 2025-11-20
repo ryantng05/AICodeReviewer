@@ -1,0 +1,22 @@
+# dependencies
+node_modules/
+pnpm-lock.yaml
+yarn.lock
+
+# build output
+.next/
+out/
+dist/
+.turbo/
+
+# env and local
+.env.local
+.env.*
+!.env.example
+
+# misc
+.DS_Store
+coverage/
+*.log
+*.tmp
+
